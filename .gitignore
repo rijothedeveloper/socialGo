@@ -1,0 +1,26 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+/bin/
+/dist/
+/build/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Go (since you were working with Go)
+*.exe
+*.test
+*.out
+vendor/
